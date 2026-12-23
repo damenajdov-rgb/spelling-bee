@@ -1,0 +1,16 @@
+{
+  "name": "real-bee",
+  "main": "server/worker.js",
+
+  "compatibility_date": "2026-12-22",
+  "keep_vars": true,
+  "upload_source_maps": true,
+
+
+  "durable_objects": {
+    "bindings": [{ "name": "MY_DURABLE_OBJECT", "class_name": "MyDurableObject" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["MyDurableObject"] }],
+
+  "assets": { "directory": "client" }
+}
